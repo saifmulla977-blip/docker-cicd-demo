@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/saifmulla977-blip/docker-cicd-demo.git'
+                git branch: 'main', url: 'https://github.com/saifmulla977-blip/docker-cicd-demo.git'
             }
         }
 
